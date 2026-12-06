@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 10 390 240">
+  <defs>
+    <linearGradient id="o" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F2B01E"/><stop offset=".55" stop-color="#EE8A1C"/><stop offset="1" stop-color="#E4561E"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#1F7A3A"/><stop offset="1" stop-color="#5DBB46"/></linearGradient>
+    <linearGradient id="n" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#14204A"/><stop offset="1" stop-color="#2B3F86"/></linearGradient>
+    <linearGradient id="r" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#7E1220"/><stop offset="1" stop-color="#C62A2F"/></linearGradient>
+  </defs>
+  <path fill="url(#g)" d="M150,192 C158,130 176,68 214,20 C200,92 186,150 150,192Z"/>
+  <path fill="url(#n)" d="M154,193 C198,140 240,70 304,24 C272,98 222,160 154,193Z"/>
+  <path fill="url(#r)" d="M158,196 C220,158 282,110 348,88 C306,142 232,186 158,196Z"/>
+  <path fill="url(#o)" d="M78,84 C30,136 46,232 152,238 C258,244 338,156 402,96 C330,134 258,194 172,198 C104,200 62,150 78,84Z"/>
+</svg>

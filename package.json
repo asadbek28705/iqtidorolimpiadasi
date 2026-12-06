@@ -1,0 +1,8 @@
+{
+  "name": "iqtidor-olimpiadasi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Iqtidor Olimpiadasi — ro'yxatdan o'tish sayti",
+  "scripts": { "start": "node --env-file=.env server.js" },
+  "engines": { "node": ">=20" }
+}
