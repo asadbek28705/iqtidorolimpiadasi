@@ -4,7 +4,7 @@
   "private": true,
   "description": "Iqtidor Olimpiadasi — ro'yxatdan o'tish sayti",
   "scripts": {
-    "start": "node --env-file=.env server.js"
+    "start": "node --env-file=.env dev-server.js"
   },
   "engines": {
     "node": ">=20"

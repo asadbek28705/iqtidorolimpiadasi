@@ -1,4 +1,4 @@
-// Lokal server: node --env-file=.env server.js
+// Lokal server: node --env-file=.env dev-server.js
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
