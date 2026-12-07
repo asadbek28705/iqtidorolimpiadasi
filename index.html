@@ -445,7 +445,7 @@ form.onsubmit=async e=>{
   $btn.disabled=true; $btn.firstChild.textContent='Yuborilmoqda...';
   try{
     const r=await fetch('/api/register',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
-    const j=await r.json();
+    let j; try{j=await r.json()}catch{showErr(`Server xatosi (${r.status}). Birozdan so'ng qayta urinib ko'ring.`);return}
     if(j.counts) data={limit:j.limit,counts:j.counts};
     if(!r.ok){showErr(j.error||'Xatolik yuz berdi');render();return}
     const s=SUBJECTS.find(x=>x.id===subject).name, m=subject==='mental';

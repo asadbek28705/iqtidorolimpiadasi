@@ -5,7 +5,8 @@ const path = require('path');
 const { getStats, register } = require('./lib/core');
 
 const PORT = process.env.PORT || 3000;
-const PUBLIC = path.join(__dirname, 'public');
+const ROOT = __dirname;
+const STATIC = ['index.html', 'logo.svg'];
 const MIME = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.svg': 'image/svg+xml', '.jpg': 'image/jpeg', '.png': 'image/png' };
 
 const json = (res, code, obj) => { res.writeHead(code, { 'Content-Type': 'application/json; charset=utf-8' }); res.end(JSON.stringify(obj)); };
@@ -24,10 +25,10 @@ http.createServer(async (req, res) => {
     return;
   }
 
-  let file = req.url.split('?')[0];
-  if (file === '/') file = '/index.html';
-  const full = path.join(PUBLIC, path.normalize(file));
-  if (!full.startsWith(PUBLIC)) { res.writeHead(403); return res.end(); }
+  // faqat sayt fayllari beriladi (.env va kod fayllari hech qachon)
+  let file = req.url.split('?')[0].replace(/^\//, '') || 'index.html';
+  if (!STATIC.includes(file)) { res.writeHead(404); return res.end('Topilmadi'); }
+  const full = path.join(ROOT, file);
   fs.readFile(full, (err, buf) => {
     if (err) { res.writeHead(404); return res.end('Topilmadi'); }
     res.writeHead(200, { 'Content-Type': MIME[path.extname(full)] || 'application/octet-stream' });
